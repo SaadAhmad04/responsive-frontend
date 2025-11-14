@@ -1,0 +1,32 @@
+[
+    {
+        "id": 1,
+        "image": "news1.png",
+        "badge": "Cultural",
+        "date": "18 Sep 2024",
+        "readTime": "6 mins",
+        "comments": 38,
+        "title": "Discover the top cultural destinations everyone is talking about.",
+        "author": "Jimmy Dave"
+    },
+    {
+        "id": 2,
+        "image": "news2.png",
+        "badge": "Travel",
+        "date": "18 Sep 2024",
+        "readTime": "6 mins",
+        "comments": 38,
+        "title": "10 smart travel hacks to help you save money on your next trip.",
+        "author": "Jimmy Dave"
+    },
+    {
+        "id": 3,
+        "image": "news3.png",
+        "badge": "Discovery",
+        "date": "18 Sep 2024",
+        "readTime": "6 mins",
+        "comments": 38,
+        "title": "Explore hidden gems around the world like a true adventurer.",
+        "author": "Jimmy Dave"
+    }
+]
